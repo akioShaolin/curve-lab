@@ -1,0 +1,8 @@
+{
+  "description": "Synthetic input; no field measurements.",
+  "samples": [
+    {"timestamp": "2000-01-01T08:00:00Z", "power_W": 100000},
+    {"timestamp": "2000-01-01T08:10:00Z", "power_W": 160000},
+    {"timestamp": "2000-01-01T08:15:00Z", "power_W": 110000}
+  ]
+}
